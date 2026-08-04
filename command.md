@@ -110,6 +110,190 @@ git init
 pip install -r requirements.txt
 ```
 
+---
+
+## Step 6: Check Git Repository Status
+
+### Command
+
+```bash
+git status
+```
+
+### What it does
+
+- Shows the current status of your Git repository.
+- Displays which files are:
+  - Modified
+  - Newly created (Untracked)
+  - Staged for commit
+- Helps you verify what changes will be included in the next commit.
+
+### Example Output
+
+```
+On branch master
+
+No commits yet
+
+Untracked files:
+  README.md
+  backend/
+  frontend/
+```
+
+---
+
+## Step 7: Add Files to the Staging Area
+
+### Command
+
+```bash
+git add .
+```
+
+### What it does
+
+- Adds all new, modified, and deleted files from the current directory to the Git staging area.
+- The `.` (dot) means **add everything in the current project folder**.
+- Files added to the staging area are ready to be committed.
+
+### Example
+
+Before running:
+
+```
+Modified:
+    app.py
+
+Untracked:
+    README.md
+```
+
+After running:
+
+```
+Changes to be committed:
+    app.py
+    README.md
+```
+
+---
+
+## Step 8: Create the First Commit
+
+### Command
+
+```bash
+git commit -m "1. setup completed"
+```
+
+### What it does
+
+- Saves a snapshot of all staged files into the Git repository.
+- The `-m` option lets you write a commit message directly from the terminal.
+- The commit message should briefly describe the changes made.
+
+### Explanation of the Command
+
+```bash
+git commit
+```
+
+Creates a new commit.
+
+```bash
+-m
+```
+
+Allows you to provide the commit message without opening a text editor.
+
+```text
+"1. setup completed"
+```
+
+This is the commit message that describes what was completed in this commit.
+
+---
+
+## Step 7: View Commit History
+
+### Command
+
+```bash
+git log --oneline
+```
+
+### What it does
+
+- Displays the commit history in a compact, one-line format.
+- Shows each commit's short hash and commit message.
+- Useful for quickly reviewing previous commits.
+- Helps identify commit IDs for operations like `git checkout`, `git reset`, or `git revert`.
+
+### Example Output
+
+```text
+a1b2c3d 1. setup completed
+d4e5f6g 2. added authentication
+h7i8j9k 3. fixed login bug
+```
+
+---
+
+
+### Example Output
+
+```
+[master (root-commit) a1b2c3d] 1. setup completed
+ 25 files changed, 1200 insertions(+)
+ create mode 100644 README.md
+ create mode 100644 backend/app.py
+```
+
+---
+
+# Updated Complete Setup Commands
+
+Run the following commands in order:
+
+```bash
+python --version
+
+python -m venv v53
+
+v53/Scripts/Activate.ps1
+
+git init
+
+pip install -r requirements.txt
+
+git status
+
+git log --oneline
+
+git add .
+
+git commit -m "1. setup completed"
+```
+
+---
+
+# Updated Summary
+
+| Step | Command                              | Purpose                                        |
+| ---- | ------------------------------------ | ---------------------------------------------- |
+| 1    | `python --version`                   | Check the installed Python version             |
+| 2    | `python -m venv v53`                 | Create a virtual environment                   |
+| 3    | `v53/Scripts/Activate.ps1`           | Activate the virtual environment               |
+| 4    | `git init`                           | Initialize a Git repository                    |
+| 5    | `pip install -r requirements.txt`    | Install project dependencies                   |
+| 6    | `git status`                         | Check the current status of the Git repository |
+| 7    | `git log --oneline`                  | View commit history in one line                |
+| 8    | `git add .`                          | Stage all project files                        |
+| 9    | `git commit -m "1. setup completed"` | Save the staged changes as a commit            |
+
+
 ### What it does
 
 - Reads the `requirements.txt` file.
